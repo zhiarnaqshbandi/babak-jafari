@@ -10,17 +10,14 @@ importers:
     dependencies:
       '@tailwindcss/vite':
         specifier: ^4.3.5
-<<<<<<< HEAD
         version: 4.3.5(vite@8.4.0(jiti@2.7.0))
       '@vercel/analytics':
         specifier: ^2.0.1
         version: 2.0.1
-=======
         version: 4.3.5(vite@8.4.0)
       '@vercel/speed-insights':
         specifier: ^2.1.1
         version: 2.1.1
->>>>>>> refs/remotes/origin/main
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -247,10 +244,8 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-<<<<<<< HEAD
   '@vercel/analytics@2.0.1':
     resolution: {integrity: sha512-MTQG6V9qQrt1tsDeF+2Uoo5aPjqbVPys1xvnIftXSJYG2SrwXRHnqEvVoYID7BTruDz4lCd2Z7rM1BdkUehk2g==}
-=======
   '@vercel/speed-insights@2.1.1':
     resolution: {integrity: sha512-gaaFVQ4Rv5IfuGU5qpvN1h+A+XvezAJZOMHAziapyWqLPzq3dmS+hUNeuAJcD55zUYAfrJIMTbSh39+xElp0+Q==}
     peerDependencies:
@@ -279,7 +274,6 @@ packages:
 
   '@vitejs/devtools-kit@0.8.3':
     resolution: {integrity: sha512-CDmcjJg3vPnXCka0s7KC9EYRD3/pFu011Bi1tGv0YRPAXHnjyfabukumZFVUcIs+U/ei9O5EpqDvxr6Jatybzg==}
->>>>>>> refs/remotes/origin/main
     peerDependencies:
       '@remix-run/react': ^2
       '@sveltejs/kit': ^1 || ^2
@@ -641,9 +635,7 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.0(jiti@2.7.0)
 
-<<<<<<< HEAD
   '@vercel/analytics@2.0.1': {}
-=======
   '@vercel/speed-insights@2.1.1': {}
 
   '@vitejs/devtools-kit@0.8.3(@devframes/agentic@1.4.0)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.0)':
@@ -751,7 +743,6 @@ snapshots:
 
   destr@2.0.5:
     optional: true
->>>>>>> refs/remotes/origin/main
 
   detect-libc@2.1.2: {}
 
