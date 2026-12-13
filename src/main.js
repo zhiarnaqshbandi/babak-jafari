@@ -1,4 +1,8 @@
 import './style.css'
+import { injectSpeedInsights } from '@vercel/speed-insights'
+
+injectSpeedInsights()
+
 const openNav = () => {
     console.log("test")
 }
