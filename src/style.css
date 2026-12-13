@@ -11,10 +11,10 @@ body {
     font-display: swap;
 }
 .hero-background {
-    background-image: url(./assets/architecture.jpg);
+    background-image: url(./assets/architecture.webp);
 }
 .projects-background {
-    background-image: url(./assets/curve.jpg);
+    background-image: url(./assets/curve.webp);
 }
 .is-open {
     display: block;

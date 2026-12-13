@@ -1,7 +1,7 @@
 import './style.css'
-import { injectSpeedInsights } from '@vercel/speed-insights';
-import { inject } from '@vercel/analytics'
-injectSpeedInsights()
+import { SpeedInsights } from '@vercel/speed-insights/next';
+import { inject } from "@vercel/analytics"
+SpeedInsights()
 inject()
 
 
