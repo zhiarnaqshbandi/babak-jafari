@@ -1,4 +1,10 @@
 import './style.css'
+import { SpeedInsights } from '@vercel/speed-insights/next';
+import { inject } from "@vercel/analytics"
+SpeedInsights()
+inject()
+
+
 const openNav = () => {
     console.log("test")
 }
@@ -17,4 +23,3 @@ closeNavEl.addEventListener("click", (event) => {
     nav.classList.remove("is-open")
     nav.classList.add("hidden")
 })
-document.m
