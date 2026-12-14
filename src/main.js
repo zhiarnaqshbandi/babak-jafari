@@ -4,10 +4,6 @@ import { inject } from "@vercel/analytics"
 injectSpeedInsights()
 inject()
 
-
-const openNav = () => {
-    console.log("test")
-}
 const hamburger = document.getElementById("hamburger");
 const nav = document.getElementById("nav");
 const closeNavEl = document.querySelector("[data-action='close-nav'");
@@ -22,4 +18,12 @@ hamburger.addEventListener("click", (event) => {
 closeNavEl.addEventListener("click", (event) => {
     nav.classList.remove("is-open")
     nav.classList.add("hidden")
+})
+
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+        if (nav.classList.contains("is-open")) {
+        nav.classList.remove("is-open")
+        }
+    }
 })

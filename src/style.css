@@ -22,6 +22,7 @@ body {
     top: 0;
     right: 0;
     width: 100%;
+    background-color: oklch(79.769% 0.16406 82.708);
     height: 100dvh;
     z-index: 99;
     padding: 2rem;
